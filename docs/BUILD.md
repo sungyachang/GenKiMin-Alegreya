@@ -54,3 +54,14 @@ The CPFont conversion uses each face’s Unicode cmap, including supplementary-p
 - [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader/blob/master/lib/EpdFont/SdCardFont.cpp) v4 was checked against the source layout and limits, including the 32-byte style records, 4,096 intervals, 65,536 glyphs and 4,096 kerning entries per side. No physical CrossPoint test was performed.
 - Sixteen X3 Regular/Bold TTF pairs loaded in the [host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) at 10, 12, 16 and 18 pt. 龘 failed in the original regular and all bold faces in that test. Several rare complex glyphs exceed the outline budget. The CPFont verifier checks the bitmap for 龘 in every slot. Desktop checks cannot confirm available memory or rendering on every device.
 - The [TW examples](x3.png) are from the [font-embolden X3 comparison](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing). Other specimens are typeset directly from the TTF files with Pillow.
+
+<a id="x3-preview"></a>
+## X3 reading simulations
+
+The [TW](x3/tw.png) and [TC](x3/tc.png) grids use the Regular TTF from each of the four families in the corresponding X3 ZIP. The preview inputs were checked byte for byte against those archives. Open the individual pages from the README for the native 528 × 792 images.
+
+The [X3 captures](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing) provided the page geometry and the bottom 47 rows of the Regular screenshot. The first baseline sits at y = 49 px, with 61 px between lines. Each line fits 15 full-width cells of 33 px for Regular or 14 cells of 34 px for the K weights. Paragraphs start one cell in. HarfBuzz shaped the text at 16 pt (2,133/64 pixels per em). Chinese advances were rounded to whole pixels. English words wrap at spaces.
+
+The [Witch(hunt) Reader TTF rasterizer](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/ttf/TtfRasterizer.cpp) used stem fitting. The simulation maps the four coverage levels to 255, 170, 85 and 0 for two-pass anti-aliasing at Normal darkness. The body is typeset on a computer. Mixed-language line breaks, gray levels and physical panel contrast have not been verified on a reader.
+
+For all four TW weights, converting every nonwhite pixel to black reproduced the title and first body line in the matching device capture with zero differing pixels. The bilingual passage diverges from the capture after that line.

@@ -64,6 +64,24 @@ This preview uses actual TTF glyphs in a software simulation. **For KOReader cho
 - **CPFont v4** · Copy the family folder to the card, e.g. `/fonts/GenKiMinAlegreyaTW-K10/GenKiMinAlegreyaTW-K10_16.cpfont`. Each archive includes four styles at every integer size from 10 to 18 pt. Medium uses Medium and Medium Italic in the regular and italic slots. Allow about 270 MB per extracted family.
 - Restart the reader and select the family. Install only one format per family name. Check embedded font settings if the book overrides your choice.
 
+## Chinese and English on the X3
+
+Compare **Regular, K05, K10 and K15** in a bilingual adaptation of *The Bookshop After the Rain*. Watch where 裡 wraps in the opening sentence, then compare the double *f* in *Coffee* and the spaces inside the letters of *sea*.
+
+Each **528 × 792** page uses the X3 TTFs at 16 pt with two-pass anti-aliasing and Normal darkness. The simulation uses Witch(hunt) Reader’s rasterizer for the text and an X3 screenshot for the footer. Line breaks and gray tones may vary on the device. [Rendering details](docs/BUILD.md#x3-preview)
+
+### TW
+
+![GenKiMin Alegreya TW full-page comparison at four weights](docs/x3/tw.png)
+
+Native size · [Regular](docs/x3/tw/regular.png) · [K05](docs/x3/tw/k05.png) · [K10](docs/x3/tw/k10.png) · [K15](docs/x3/tw/k15.png)
+
+### TC
+
+![GenKiMin Alegreya TC full-page comparison at four weights](docs/x3/tc.png)
+
+Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) · [K10](docs/x3/tc/k10.png) · [K15](docs/x3/tc/k15.png)
+
 ## On e-paper
 
 ![TW TTF pages reconstructed from X3 screenshots](docs/x3.png)
