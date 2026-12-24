@@ -8,16 +8,32 @@
 
 ## 該下載哪個 ZIP？
 
-第一次試用，建議從臺灣常見的 TW 月版開始。一般橫排與原生直排都適用。
+**先確認你用哪套韌體或閱讀 App。** 同一台 X4，用 Witch(hunt) Reader 可選 X3 精簡版，用 CrossPoint 則要用 CPFont。X4 Classic 和 X4 是不同機型。請在「關於」或「系統資訊」查看名稱和版本。
 
-- **X3 搭配 Witch(hunt) Reader**　[下載 TW 精簡版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip)，一包就能比較原版、K05、K10、K15。每個家族只含 Regular 和 Bold。
-- **電腦、閱讀 App 或一般 KOReader**　[下載 TW 原版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip)，內含原生 Medium 和西文斜體。
+下表提供普通版，適用於橫排及軟體原生直排。喜歡臺灣常見字形可先選 **TW 月版**，偏好傳統鉛字風格請選 **TC 丹版**。[比較字形](#forms)
 
-![先依排版選普通版或 Vertical，再選 TW 或 TC，最後依裝置和字重選 X3、Original、Emboldened 或 CPFont](docs/choose-zh.png)
+| 韌體或 App | 機型或需求 | TW 月版 | TC 丹版 |
+|---|---|---|---|
+| Witch(hunt) Reader 2.58 | X3、X4、X4 Classic、X4 Pro | [X3 精簡版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) | [X3 精簡版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-X3.zip) |
+| Witch(hunt) Reader 2.58 | TTF 載不進去，或需要完整四樣式 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X3、X4，或未啟用外部記憶體 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X4 Classic、X4 Pro，已啟用 PSRAM | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| CrossMux（支援 v4） | X3、X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| 閱星曈原廠 | 閱讀字型支援 TTF，例如甘草韌體 | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| 閱星曈原廠 | 只接受 BIN 或 XTF | [需轉檔](docs/READERS.md#stock) | [需轉檔](docs/READERS.md#stock) |
+| KOReader、Readest、其他支援 TTF 的 App | 一般閱讀，含原生 Medium | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [原版 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| 支援 TTF 的閱讀器或 App | 想比較 K05、K10、K15 和西文斜體 | [加粗 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Emboldened.zip) | [加粗 TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Emboldened.zip) |
 
-[普通版下載表](#standard) · [Vertical 預旋轉版下載表](#vertical) · [比較 TW 與 TC 字形](#forms)
+**檔名中的 X3 代表精簡 TTF 包**，含原版與三種加粗版，每個家族只留 Regular 和 Bold。CPFont 連結先選中等加粗的 K10，想要原版、Medium 或其他字重請看[完整下載表](#standard)。使用 KOReader Vertical Read 等整頁順時針旋轉流程才選 [Vertical](#vertical)。
 
-**X3 找不到剛裝的字型？** 完整四樣式 TTF 可能超過韌體的記憶體映射限制，整個家族都不會列出。請先將同名舊資料夾移回電腦，再複製精簡版的家族資料夾並重新啟動。只覆蓋檔案可能會留下舊斜體。需要四種樣式且韌體支援 CPFont v4 時，可在普通版下載表選一個 CPFont 字重，例如 K10。請勿混裝同名 TTF 和 CPFont。
+[各機型安裝、其他韌體與疑難排解](docs/READERS.md) · [開啟決策圖](docs/choose-zh.png)
+
+<details>
+<summary>展開下載決策圖</summary>
+
+![依韌體及機型選擇精簡 TTF、CPFont、一般 TTF 或轉檔，再選字形和排版](docs/choose-zh.png)
+
+</details>
 
 <a id="forms"></a>
 ## 比較字形
@@ -36,8 +52,6 @@
 
 <a id="standard"></a>
 ## 下載 v1.1.0
-
-一般橫排和閱讀器原生直排請用下表的普通版。電腦或閱讀 App 可先選 **TTF 原版**，使用 Witch(hunt) Reader 的 X3 可先選 **X3 精簡版**。使用 KOReader Vertical Read 補丁請跳到 [Vertical 預旋轉版](#vertical)。
 
 普通版的 16 個 ZIP 與 v1.0.0 完全相同，已安裝者無須更新。表中列出壓縮檔大小。 [SHA256SUMS](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/SHA256SUMS)
 
@@ -74,6 +88,8 @@
 
 ## 安裝
 
+以下記憶卡路徑適用於 Witch(hunt) Reader 與 CrossPoint。請先解壓縮，其他系統請看[分機型說明](docs/READERS.md)。
+
 - **一般 TTF**　解壓縮後安裝需要的字型，或依閱讀器說明匯入。原生 Medium 在部分系統會單獨列為一個家族。
 - **X3 精簡版 TTF**　每包有原版、K05、K10、K15 四個家族，各含 Regular 和 Bold。將想用的家族資料夾複製到記憶卡的 `/fonts/`。精簡的是樣式數量，字元集不變。
 - **CPFont v4**　每包有 10 到 18 pt 共九個字級，每級包含四種樣式。將整個家族資料夾放到記憶卡的 `/fonts/`，例如 `/fonts/GenKiMinAlegreyaTW-K10/GenKiMinAlegreyaTW-K10_16.cpfont`。Medium 包以 Medium 和 Medium Italic 作為正文與斜體。解壓後每包約 270 MB，請預留空間。
@@ -103,7 +119,7 @@
 
 這組 TW 版 TTF 圖片取自《雨後的書店》。X3 截圖只有黑白，圖中依原字型與截圖位置重建 Two-pass、Normal 的四階灰階，亮度是估計值。[原始截圖與方法](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如粗體「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 僅核對 v4 格式，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
+**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如粗體「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
 
 ## 來源與授權
 

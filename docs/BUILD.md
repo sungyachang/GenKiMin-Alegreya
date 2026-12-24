@@ -51,7 +51,7 @@ The CPFont conversion uses each face’s Unicode cmap, including supplementary-p
 - 72 TTF files, including 48 generated K faces. Source and output hashes matched the build manifests. The bold outlines, widths, cmap, GPOS and GSUB matched their original counterparts.
 - 180 CPFont v4 files, four style slots per file. Each style has 33,143 Unicode mappings in 2,094 intervals. The verifier checks the TTF character sets and checksums, v4 counts, bitmap lengths and offsets, selected glyph ink, every archived file against its input and the SHA-256 list.
 - The [Witch(hunt) Reader SD loader](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/SdCardFont.cpp) loaded all files in a host build. A mixed-language sample produced the same four missing lookups as a separate U+FFFD control. The source fonts lack that replacement character, which the loader adds once per style. Extended Latin ligatures without encoded output glyphs, including Th and fj, can be dropped by the converter.
-- [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader/blob/master/lib/EpdFont/SdCardFont.cpp) v4 was checked against the source layout and limits, including the 32-byte style records, 4,096 intervals, 65,536 glyphs and 4,096 kerning entries per side. No physical CrossPoint test was performed.
+- [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/lib/EpdFont/SdCardFont.cpp) v4 was checked against the source layout and limits, including the 32-byte style records, 4,096 intervals, 65,536 glyphs and 4,096 kerning entries per side. No physical CrossPoint test was performed.
 - Sixteen X3 Regular/Bold TTF pairs loaded in the [host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) at 10, 12, 16 and 18 pt. 龘 failed in the original regular and all bold faces in that test. Several rare complex glyphs exceed the outline budget. The CPFont verifier checks the bitmap for 龘 in every slot. Desktop checks cannot confirm available memory or rendering on every device.
 - The [TW examples](x3.png) are from the [font-embolden X3 comparison](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing). Other specimens are typeset directly from the TTF files with Pillow.
 
@@ -65,3 +65,12 @@ The [X3 captures](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALI
 The [Witch(hunt) Reader TTF rasterizer](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/ttf/TtfRasterizer.cpp) used stem fitting. The simulation maps the four coverage levels to 255, 170, 85 and 0 for two-pass anti-aliasing at Normal darkness. The body is typeset on a computer. Mixed-language line breaks, gray levels and physical panel contrast have not been verified on a reader.
 
 For all four TW weights, converting every nonwhite pixel to black reproduced the title and first body line in the matching device capture with zero differing pixels. The bilingual passage diverges from the capture after that line.
+
+<a id="mapping-test"></a>
+## Why the compact TTF package is called X3
+
+[繁體中文安裝指南](READERS.md) · [Reader guide](READERS.en.md)
+
+On 2026-12-24 we tested the standard TW and TC families (Original, K05, K10 and K15) using the [host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) with Witch(hunt) Reader 0bdc113eb. The [family planner](https://github.com/jpirnay/witchhunt-reader/blob/2.58/lib/EpdFont/ttf/TtfFamily.cpp#L443-L467) and registry source matched release 2.58. The test held the usable store at 3,473,408 bytes and increased the free page count passed to `ttf::fitsStore` from 1 until the first success.
+
+Minimums were 23 pages for TW and 24 for TC with two styles, rising to 39 for TW and 40 for TC with four styles. At 32 mapping pages, Regular plus Bold loaded across all eight families and the four-style sets exceeded the budget. At 54 simulated pages all four styles loaded at 10, 12, 16 and 18 pt. The four-style original test excludes Medium and Medium Italic. These are host scenarios. Device builds and available pages vary. We did not measure the mapping budget on an X4, X4 Classic or X4 Pro. CrossPoint recommendations use its published board configuration, format checks and documentation.

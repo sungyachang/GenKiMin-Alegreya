@@ -8,16 +8,32 @@ Traditional Chinese reading fonts pairing GenKiMin2 with Alegreya for Latin text
 
 ## Which ZIP do I need?
 
-For horizontal text or native vertical layout, start with TW for contemporary Taiwanese forms.
+**Check the firmware or reading app first.** An X4 running Witch(hunt) Reader can use the compact X3 ZIP. The same X4 running CrossPoint needs CPFont. X4 Classic is a separate model. Check About or System Information for the name and version.
 
-- **X3 with Witch(hunt) Reader** · [Download TW X3](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) to compare the original, K05, K10 and K15. Each family contains Regular and Bold.
-- **Desktop, reading apps or standard KOReader** · [Download TW Original](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) for the native weights, including Medium, and Latin italics.
+These links cover horizontal and native vertical layout. Choose **TW** for contemporary Taiwanese forms or **TC** for traditional letterpress forms. [Compare forms](#forms)
 
-![Choose Standard or Vertical by layout, TW or TC by character forms, then X3, Original, Emboldened or CPFont by device and weight](docs/choose-en.png)
+| Firmware or app | Device or requirement | TW | TC |
+|---|---|---|---|
+| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-X3.zip) |
+| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| Xteink stock | BIN or XTF only | [Convert](docs/READERS.en.md#stock) | [Convert](docs/READERS.en.md#stock) |
+| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Emboldened.zip) |
 
-[Standard downloads](#standard) · [Vertical downloads](#vertical) · [Compare TW and TC](#forms)
+**X3 in the filename means compact TTF.** It includes the original and all three heavier families, each with Regular and Bold. The CPFont links suggest K10 as a starting point. See [all weights](#standard) for Original, Medium and other options. Choose [Vertical](#vertical) only for clockwise page rotation such as the KOReader Vertical Read patch.
 
-**Font missing from the X3 list?** A four-style TTF family can exceed the firmware’s memory mapping budget and disappear from the list. Move the old family folder back to your computer, copy the compact X3 folder to the card and restart. Overwriting files can leave old italics behind. For all four styles on firmware supporting CPFont v4, choose one CPFont weight such as K10 in the standard table. Keep only one format per family name.
+[Installation, other firmware and troubleshooting](docs/READERS.en.md) · [Open decision chart](docs/choose-en.png)
+
+<details>
+<summary>Show the download decision chart</summary>
+
+![Choose compact TTF, CPFont, standard TTF or conversion by firmware and model, then choose forms and layout](docs/choose-en.png)
+
+</details>
 
 <a id="forms"></a>
 ## Compare character forms
@@ -37,7 +53,7 @@ For horizontal text or native vertical layout, start with TW for contemporary Ta
 <a id="standard"></a>
 ## Downloads for v1.1.0
 
-For horizontal text or native vertical layout, use the standard editions below. Start with **Original TTF** on desktop or **X3 TTF** for Witch(hunt) Reader on X3. For the KOReader Vertical Read patch, see [Vertical editions](#vertical).
+All standard packages are listed below.
 
 All 16 standard ZIPs are unchanged from v1.0.0. Existing users can keep their installations. Sizes are compressed. [SHA256SUMS](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/SHA256SUMS)
 
@@ -74,6 +90,8 @@ This preview uses actual TTF glyphs in a software simulation. **For KOReader cho
 
 ## Installation
 
+Extract the ZIP first. The SD paths below apply to Witch(hunt) Reader and CrossPoint. See the [device guide](docs/READERS.en.md) for other systems.
+
 - **TTF** · Install the desired faces or import them into your reading app. Some systems list Medium as a separate family.
 - **X3 TTF** · Copy selected folders to `/fonts/` on the card. Original, K05, K10 and K15 each include Regular and Bold only, with full character coverage.
 - **CPFont v4** · Copy the family folder to the card, e.g. `/fonts/GenKiMinAlegreyaTW-K10/GenKiMinAlegreyaTW-K10_16.cpfont`. Each archive includes four styles at every integer size from 10 to 18 pt. Medium uses Medium and Medium Italic in the regular and italic slots. Allow about 270 MB per extracted family.
@@ -103,7 +121,7 @@ Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) ·
 
 The monochrome X3 screenshots of 《雨後的書店》 provided glyph positions for a four-level reconstruction of two-pass AA at Normal darkness. Gray tones are estimates. [Original screenshots and method](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**Compatibility** · The Witch(hunt) Reader host loader opened all 16 X3 pairs and 180 CPFont files. Its TTF rasterizer can skip complex glyphs such as bold 龘. CPFont contains pre-rendered bitmaps for that character but loses some Latin ligatures and OpenType features. CrossPoint Reader compatibility was checked against its v4 format only. Actual vertical layout depends on reader support for the TTF vertical tables. The Vertical editions have not been tested on a physical reader.
+**Compatibility** · The Witch(hunt) Reader host loader opened all 16 X3 pairs and 180 CPFont files. Its TTF rasterizer can skip complex glyphs such as bold 龘. CPFont contains pre-rendered bitmaps for that character but loses some Latin ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. Actual vertical layout depends on reader support for the TTF vertical tables. The Vertical editions have not been tested on a physical reader.
 
 ## Credits and licensing
 
