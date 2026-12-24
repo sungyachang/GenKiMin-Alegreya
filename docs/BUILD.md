@@ -1,0 +1,53 @@
+# Building GenKiMin Alegreya
+
+[繁體中文](../README.md) · [English](../README.en.md)
+
+The repository stores the merge, conversion and packaging tools. Font binaries are distributed in release archives. Use Python 3.11 or later and start with a fresh build directory. Allow at least 6 GB of free space in addition to source fonts and tools.
+
+## Inputs for v1.0.0
+
+- [GenKiMin2 2.000](https://github.com/ButTaiwan/genyo-font/releases) · put GenKiMin2-R.ttc, GenKiMin2-M.ttc, GenKiMin2-B.ttc and SIL_Open_Font_License_1.1.txt together in one directory.
+- [Alegreya 2.003](https://github.com/huertatipografica/Alegreya) · the six static Alegreya-STYLE.ttf files listed in [SOURCES.sha256](SOURCES.sha256). The checksums identify the specific inputs even if a newer release is available.
+- [font-embolden](https://github.com/sungyachang/font-embolden/tree/bec4d968ca5f305e06451316b568908bd6e925e8) at bec4d96. Its default metrics and point reduction were used for all three K families.
+- [Witch(hunt) Reader](https://github.com/jpirnay/witchhunt-reader/tree/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/scripts) at 0bdc113eb. The scripts directory must contain fontconvert_sdcard.py, kern_extract.py and kern_reduce.py.
+
+Check the licenses of replacement inputs. The included OFL.txt carries the upstream notices for these versions. Update the credits and license if using different sources.
+
+## Build
+
+Run from the project root. Set the first three paths to your local inputs.
+
+```sh
+GENKI=/path/to/GenKiMin2-ttc
+ALEGREYA=/path/to/Alegreya
+READER=/path/to/witchhunt-reader
+
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install fonttools==4.57.0 freetype-py==2.5.1 Pillow==11.1.0 \
+  'git+https://github.com/sungyachang/font-embolden.git@bec4d968ca5f305e06451316b568908bd6e925e8'
+python tools/merge.py "$GENKI" "$ALEGREYA" build/fonts
+for region in TW TC; do
+  family="GenKiMinAlegreya${region}"
+  font-embolden build "build/fonts/$family" --family "$family" -o build/fonts
+done
+for d in build/fonts/*-K*; do font-embolden verify "$d"; done
+python tools/specimens.py
+python tools/cpfont.py build/fonts build/cpf "$READER/lib/EpdFont/scripts" --jobs 2
+python tools/package.py
+python tools/verify.py
+(cd dist && sha256sum -c SHA256SUMS)
+```
+
+The script selects a TTC face by PostScript name, takes printable ASCII, Latin letters and supported combining accents from Alegreya, and merges the layout tables. The upright Chinese style is paired with either the corresponding upright or italic Latin style. Rebuilding all twelve original faces with fontTools 4.57.0 matched the distributed fonts in every table except the timestamps and checksum adjustment in head.
+
+The CPFont conversion uses each face’s Unicode cmap, including supplementary-plane characters. The original bold slots are shared across the five outputs per region and size. Conversion can take a long time with the upstream Python pixel loop. The release build accelerated packing locally with NumPy, using the upper two bits of each 8-bit coverage sample, most significant pixel first and zero padding at the end of each glyph. FreeType version and hinting can affect the resulting bitmaps. This is a functional rebuild recipe. Exact ZIP hashes depend on inputs, timestamps and library versions.
+
+## Verification for v1.0.0
+
+- 36 TTF files, including 24 generated K faces. Source and output hashes matched the build manifests. The bold outlines, widths, cmap, GPOS and GSUB matched their original counterparts.
+- 90 CPFont v4 files, four style slots per file. Each style has 33,143 Unicode mappings in 2,094 intervals. The verifier checks the TTF character sets and checksums, v4 counts, bitmap lengths and offsets, selected glyph ink, every archived file against its input and the SHA-256 list.
+- The [Witch(hunt) Reader SD loader](https://github.com/jpirnay/witchhunt-reader/blob/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/SdCardFont.cpp) loaded all files in a host build. A mixed-language sample produced the same four missing lookups as a separate U+FFFD control. The source fonts lack that replacement character, which the loader adds once per style. Extended Latin ligatures without encoded output glyphs, including Th and fj, can be dropped by the converter.
+- [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader/blob/master/lib/EpdFont/SdCardFont.cpp) v4 was checked against the source layout and limits, including the 32-byte style records, 4,096 intervals, 65,536 glyphs and 4,096 kerning entries per side. No physical CrossPoint test was performed.
+- Eight X3 Regular/Bold TTF pairs loaded in the [host harness](https://github.com/sungyachang/font-embolden/blob/bec4d96/tools/reader.cpp) at 10, 12, 16 and 18 pt. 龘 failed in the original regular and all bold faces in that test. Several rare complex glyphs exceed the outline budget. The CPFont verifier checks the bitmap for 龘 in every slot. Desktop checks cannot confirm available memory or rendering on every device.
+- The [TW examples](x3.png) are from the [font-embolden X3 comparison](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing). Other specimens are typeset directly from the TTF files with Pillow.
