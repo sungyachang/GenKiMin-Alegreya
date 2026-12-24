@@ -20,20 +20,42 @@
 - **K05、K10、K15** 各自從 Regular 與 Italic 加粗，約對應 KOReader 的 +½、+1、+1½。每組保留原生 Bold 和 Bold Italic。加粗會稍微增加前進寬度，可能改變換行。
 - **Medium** 是上游另行設計的字重。和 K10 的目標字重同為 500，但筆畫、字腔和間距會有差異。想找介於 Regular 和 Bold 之間的字重，可以先比較這兩款。
 
-## 下載 v1.0.0
+## 下載 v1.1.0
 
-一般電腦或閱讀 App 可先選 **TTF 原版**。使用 Witch(hunt) Reader 的 X3 可先選 **X3 精簡版**。若韌體使用 CPFont v4，只要選一種字形和字重即可。各連結於 [v1.0.0 正式發布](https://github.com/sungyachang/GenKiMin-Alegreya/releases)後生效，標示為壓縮檔大小。
+一般橫排和閱讀器原生直排請用下表的普通版。電腦或閱讀 App 可先選 **TTF 原版**，使用 Witch(hunt) Reader 的 X3 可先選 **X3 精簡版**。使用 KOReader Vertical Read 補丁請跳到 [Vertical 預旋轉版](#vertical)。
+
+普通版的 16 個 ZIP 與 v1.0.0 完全相同，已安裝者無須更新。表中列出壓縮檔大小。 [SHA256SUMS](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/SHA256SUMS)
 
 | 下載項目 | TW 月版 | TC 丹版 |
 |---|---|---|
-| TTF · 原版 | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-Original.zip) | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-Original.zip) |
-| TTF · 加粗版 | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-Emboldened.zip) | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-Emboldened.zip) |
-| TTF · X3 精簡版 | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-X3.zip) | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-X3.zip) |
-| CPFont · 原版 | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-Original-CPFont.zip) |
-| CPFont · Medium | [ZIP · 139.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-Medium-CPFont.zip) | [ZIP · 139.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-Medium-CPFont.zip) |
-| CPFont · K05 | [ZIP · 140.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-K05-CPFont.zip) | [ZIP · 140.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-K05-CPFont.zip) |
-| CPFont · K10 | [ZIP · 142.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [ZIP · 142.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
-| CPFont · K15 | [ZIP · 143.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TW-K15-CPFont.zip) | [ZIP · 143.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.0.0/GenKiMinAlegreya-TC-K15-CPFont.zip) |
+| TTF · 原版 | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| TTF · 加粗版 | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Emboldened.zip) | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Emboldened.zip) |
+| TTF · X3 精簡版 | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-X3.zip) |
+| CPFont · 原版 | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 139.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Medium-CPFont.zip) | [ZIP · 139.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 140.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K05-CPFont.zip) | [ZIP · 140.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 142.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [ZIP · 142.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 143.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K15-CPFont.zip) | [ZIP · 143.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K15-CPFont.zip) |
+
+<a id="vertical"></a>
+## Vertical 預旋轉版
+
+這組字型為 [KOReader Vertical Read 補丁](https://github.com/plateaukao/koreader_patch_vertical_read) 的排版方式製作。中文字形已先逆時針旋轉 90°，並換用直排標點。程式把橫排頁面順時針轉回 90° 後，中文正立，英文側排。若你看到整行中文字側倒，請切回普通版。
+
+![TW 與 TC 預旋轉版在整頁轉向後的示意，包含引號、破折號及側排英文](docs/vertical.png)
+
+上圖由實際 TTF 排字後旋轉，屬於軟體模擬。**KOReader 請下載 TTF。** 下表的 X3 和 CPFont 為實驗用，只有在閱讀器提供相同的整頁旋轉流程時才適用。單純切換螢幕方向或開啟原生直排，通常不需要這些版本。
+
+| 下載項目 | TW 月版 | TC 丹版 |
+|---|---|---|
+| TTF · 原版 | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Original.zip) | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Original.zip) |
+| TTF · 加粗版 | [ZIP · 109.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Emboldened.zip) | [ZIP · 109.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Emboldened.zip) |
+| TTF · X3 精簡版 | [ZIP · 72.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-X3.zip) | [ZIP · 72.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-X3.zip) |
+| CPFont · 原版 | [ZIP · 136.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Original-CPFont.zip) | [ZIP · 136.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 138.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Medium-CPFont.zip) | [ZIP · 138.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 139.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K05-CPFont.zip) | [ZIP · 138.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 140.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K10-CPFont.zip) | [ZIP · 140.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 141.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K15-CPFont.zip) | [ZIP · 141.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K15-CPFont.zip) |
 
 ## 安裝
 
@@ -48,7 +70,7 @@
 
 這組 TW 版 TTF 圖片取自《雨後的書店》。X3 截圖只有黑白，圖中依原字型與截圖位置重建 Two-pass、Normal 的四階灰階，亮度是估計值。[原始截圖與方法](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入八組 X3 字型與全部 90 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如粗體「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 僅核對 v4 格式，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。本版未收錄預先旋轉的 Vertical 字型。
+**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如粗體「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 僅核對 v4 格式，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
 
 ## 來源與授權
 

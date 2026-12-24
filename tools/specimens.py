@@ -73,3 +73,26 @@ for i, (name, style, suffix) in enumerate(
     if i < 4:
         rule(y + 42)
 im.save(root / "docs" / "weights.png")
+page(800)
+for i, (r, words) in enumerate([("TWVertical", "TW"), ("TCVertical", "TC")]):
+    x = 65 + i * 675
+    line(x, 76, words + "  /  Vertical", 43, teal)
+    d.line((x, 103, x + 600, 103), fill="#c3cabc", width=2)
+    for j, phrase in enumerate(
+        [
+            "「海風來了！」她說。",
+            "遠方的燈塔——亮了。",
+            "潮水退去，沙灘上",
+            "留下《海邊的信》。",
+            "書名是 Sea Letters。",
+            "一九二六年，晴。",
+        ]
+    ):
+        font = face(56, r)
+        width = round(font.getlength(phrase))
+        if width > 650:
+            raise ValueError((phrase, width))
+        strip = Image.new("RGB", (width + 12, 92), paper)
+        ImageDraw.Draw(strip).text((4, 63), phrase, font=font, anchor="ls", fill=ink)
+        im.paste(strip.transpose(Image.Transpose.ROTATE_270), (x + 514 - j * 101, 125))
+im.save(root / "docs" / "vertical.png")

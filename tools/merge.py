@@ -12,6 +12,7 @@ from fontTools.merge import Merger
 from fontTools.otlLib.maxContextCalc import maxCtxFont
 from fontTools.ttLib import TTCollection, TTFont, newTable
 from fontTools.ttLib.tables.otTables import LangSysRecord
+from rotate_cjk import prepare_for_koreader
 
 STYLES = {
     "Regular": ("R", "Regular", 400, False),
@@ -144,12 +145,16 @@ def build(
     subsetter.subset(latin)
     combine_language_defaults(chinese, latin)
 
-    latin["vhea"] = deepcopy(chinese["vhea"])
-    latin["vmtx"] = newTable("vmtx")
-    latin["vmtx"].metrics = {
-        glyph: (1000, chinese["hhea"].ascent - getattr(latin["glyf"][glyph], "yMax", 0))
-        for glyph in latin.getGlyphOrder()
-    }
+    if "vhea" in chinese:
+        latin["vhea"] = deepcopy(chinese["vhea"])
+        latin["vmtx"] = newTable("vmtx")
+        latin["vmtx"].metrics = {
+            glyph: (
+                1000,
+                chinese["hhea"].ascent - getattr(latin["glyf"][glyph], "yMax", 0),
+            )
+            for glyph in latin.getGlyphOrder()
+        }
     latin_mapped_ids = {
         codepoint: len(chinese.getGlyphOrder()) + latin.getGlyphID(glyph)
         for codepoint, glyph in latin.getBestCmap().items()
@@ -158,7 +163,8 @@ def build(
     merger.options.drop_tables = ["BASE", "DSIG"]
     font = merger.merge([font_data(chinese), font_data(latin)])
     font.recalcTimestamp = False
-    font["BASE"] = chinese["BASE"]
+    if "BASE" in chinese:
+        font["BASE"] = chinese["BASE"]
     set_family_metadata(
         font, chinese, latin_source, style, file_style, weight, italic, family, notice
     )
@@ -185,12 +191,14 @@ def generate(task):
         (face,) = (
             f
             for f in collection.fonts
-            if f["name"].getDebugName(6) == f"GenKiMin2{region}-{code}"
+            if f["name"].getDebugName(6) == f"GenKiMin2{region[:2]}-{code}"
         )
         face.recalcTimestamp = False
         chinese = TTFont(font_data(face), recalcTimestamp=False)
     finally:
         collection.close()
+    if region.endswith("Vertical"):
+        prepare_for_koreader(chinese)
     latin = args.alegreya / f"Alegreya-{suffix}.ttf"
     base, donor = build(
         chinese, latin, target, style, suffix, weight, italic, family, notice
@@ -210,4 +218,13 @@ if __name__ == "__main__":
     parser.add_argument("--jobs", type=int, default=2)
     args = parser.parse_args()
     with ProcessPoolExecutor(args.jobs) as pool:
-        list(pool.map(generate, [(args, r, s) for r in ("TC", "TW") for s in STYLES]))
+        list(
+            pool.map(
+                generate,
+                [
+                    (args, r, s)
+                    for r in ("TC", "TW", "TC Vertical", "TW Vertical")
+                    for s in STYLES
+                ],
+            )
+        )

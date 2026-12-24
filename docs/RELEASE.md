@@ -1,14 +1,20 @@
-# GenKiMin Alegreya v1.0.0
+# GenKiMin Alegreya v1.1.0
 
-繁體中文閱讀字型，結合源起明體 GenKiMin2 2.000 與 Alegreya 2.003。TW 為月版，TC 為丹版。
+本版新增 TW Vertical 與 TC Vertical。普通版的 16 個 ZIP 與 v1.0.0 完全相同，已下載者無須重新安裝。
 
-- 一般系統請選 Original.zip（含原生 Medium）或 Emboldened.zip（K05、K10、K15）。
-- 使用 Witch(hunt) Reader 的 X3 可選 X3.zip，內含原版及三個加粗版本的 Regular 和 Bold。
-- 使用 CPFont v4 的閱讀器請選一個 CPFont.zip。各包均提供 10 至 18 pt，每級 1 pt、四種樣式。解壓縮後將字型家族資料夾放入記憶卡的 `/fonts/`，請勿在同一資料夾混放 TTF 和 CPFont。
-- X3 的 TTF 光柵化器可能無法顯示少數筆畫複雜的字，如「龘」。CPFont 已預先轉換，但部分西文連字與 OpenType 特性無法保留。
+This release adds TW Vertical and TC Vertical. All 16 standard packages are unchanged from v1.0.0.
 
-For desktop use, choose Original or Emboldened. X3 contains Regular/Bold pairs for Witch(hunt) Reader. Each CPFont v4 download includes one family with four styles at nine sizes. Pick TW for contemporary Taiwanese forms or TC for traditional letterpress forms.
+源起明體 GenKiMin2 2.000 × Alegreya 2.003。TW 為月版，TC 為丹版。
 
-[下載與安裝](https://github.com/sungyachang/GenKiMin-Alegreya#readme) · [English guide](https://github.com/sungyachang/GenKiMin-Alegreya/blob/main/README.en.md)
+**一般橫排與閱讀器原生直排請選 TW 或 TC**。檔名含 Vertical 的版本已預先旋轉中文字形，僅用於先橫排、再將整頁順時針旋轉 90° 的流程，例如 KOReader Vertical Read 補丁。一般閱讀器請勿選用 Vertical。
 
-All font files are distributed under SIL OFL 1.1. SHA256SUMS covers all 16 ZIP files.
+- Original.zip 包含 Regular、Medium、Bold 和各自的斜體。
+- Emboldened.zip 包含 K05、K10、K15 三套，每套四種樣式。
+- X3.zip 提供 Regular 和 Bold 的精簡組合，含原版與三種加粗版。
+- CPFont.zip 每包一個家族，10 至 18 pt 共九個字級，各含四種樣式。解壓後將家族資料夾放到記憶卡的 `/fonts/`，勿與同名 TTF 混放。
+
+**Use TW or TC for normal text and native vertical layout.** Choose Vertical TTF only for a clockwise page rotation workflow. Vertical X3 and CPFont packages are experimental and require a matching rendering workflow. KOReader uses TTF here, not CPFont.
+
+[中文下載表](https://github.com/sungyachang/GenKiMin-Alegreya#readme) · [English download guide](https://github.com/sungyachang/GenKiMin-Alegreya/blob/main/README.en.md)
+
+All fonts are distributed under SIL OFL 1.1. SHA256SUMS covers all 32 ZIP files.

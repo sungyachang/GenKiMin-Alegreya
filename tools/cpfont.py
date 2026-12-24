@@ -57,7 +57,7 @@ if __name__ == "__main__":
     tasks = [
         (r, s, args.fonts, args.output, args.scripts)
         for s in range(10, 19)
-        for r in ("TC", "TW")
+        for r in ("TC", "TW", "TCVertical", "TWVertical")
     ]
     with ProcessPoolExecutor(args.jobs) as pool:
         list(pool.map(build, tasks))

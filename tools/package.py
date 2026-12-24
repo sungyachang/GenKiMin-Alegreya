@@ -16,6 +16,15 @@ def archive(item):
     if len(sources) != count:
         raise ValueError(f"{name}: expected {count} files, found {len(sources)}")
     out = OUT / (name + ".zip")
+    if "Vertical" in name:
+        note += "\n預旋轉版本，僅供整頁順時針旋轉 90° 的排版流程。一般直排請選普通版。\nPre-rotated CJK only for clockwise page rotation. For native vertical text use the standard edition."
+        if "CPFont" in name or "X3" in name:
+            note += "\n實驗版，請先確認閱讀器能旋轉整頁。\nExperimental. KOReader itself does not load CPFont."
+    italic = (
+        "Only the Latin letters are italicized."
+        if "Vertical" in name
+        else "Italic changes the Latin letters. Chinese remains upright."
+    )
     text = f"""{name}
 
 {note}
@@ -23,7 +32,7 @@ def archive(item):
 TW 月版 / TC 丹版 · GenKiMin2 2.000 + Alegreya 2.003
 K05, K10, K15: synthetic +½, +1, +1½ via font-embolden.
 Medium uses the original Medium outlines.
-Italic changes the Latin letters. Chinese remains upright.
+{italic}
 
 請保留隨附授權及著作權聲明。請勿單獨販售字型。
 Redistribute under the SIL Open Font License 1.1 with the attached notices.
@@ -54,7 +63,7 @@ https://github.com/sungyachang/font-embolden
 
 
 def packages():
-    for region in ("TW", "TC"):
+    for region in ("TW", "TC", "TWVertical", "TCVertical"):
         base = f"GenKiMinAlegreya{region}"
         prefix = f"GenKiMinAlegreya-{region}-"
         original = BUILD / "fonts" / base
