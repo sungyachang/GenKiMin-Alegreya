@@ -6,7 +6,21 @@ Traditional Chinese reading fonts pairing GenKiMin2 with Alegreya for Latin text
 
 ![Reading sample from After the Rain in Chinese and English](docs/reading.png)
 
-## Choose a form
+## Which ZIP do I need?
+
+For horizontal text or native vertical layout, start with TW for contemporary Taiwanese forms.
+
+- **X3 with Witch(hunt) Reader** · [Download TW X3](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) to compare the original, K05, K10 and K15. Each family contains Regular and Bold.
+- **Desktop, reading apps or standard KOReader** · [Download TW Original](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) for the native weights, including Medium, and Latin italics.
+
+![Choose Standard or Vertical by layout, TW or TC by character forms, then X3, Original, Emboldened or CPFont by device and weight](docs/choose-en.png)
+
+[Standard downloads](#standard) · [Vertical downloads](#vertical) · [Compare TW and TC](#forms)
+
+**Font missing from the X3 list?** A four-style TTF family can exceed the firmware’s memory mapping budget and disappear from the list. Move the old family folder back to your computer, copy the compact X3 folder to the card and restart. Overwriting files can leave old italics behind. For all four styles on firmware supporting CPFont v4, choose one CPFont weight such as K10 in the standard table. Keep only one format per family name.
+
+<a id="forms"></a>
+## Compare character forms
 
 **TW** uses contemporary Taiwanese forms. **TC** draws on traditional letterpress forms. Both cover the same characters. Compare the lower half of 青 and the dot in 者.
 
@@ -20,6 +34,7 @@ Traditional Chinese reading fonts pairing GenKiMin2 with Alegreya for Latin text
 - **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each starts from the original Regular and Italic outlines and retains native Bold and Bold Italic. Expanded advances may change line breaks.
 - **Medium** is a separate design. Both Medium and K10 target 500. Compare counters and spacing to decide which reads better at your usual size.
 
+<a id="standard"></a>
 ## Downloads for v1.1.0
 
 For horizontal text or native vertical layout, use the standard editions below. Start with **Original TTF** on desktop or **X3 TTF** for Witch(hunt) Reader on X3. For the KOReader Vertical Read patch, see [Vertical editions](#vertical).

@@ -6,13 +6,27 @@
 
 ![TW 版中英混排。雨後的書店，After the Rain](docs/reading.png)
 
-## 先選字形
+## 該下載哪個 ZIP？
+
+第一次試用，建議從臺灣常見的 TW 月版開始。一般橫排與原生直排都適用。
+
+- **X3 搭配 Witch(hunt) Reader**　[下載 TW 精簡版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip)，一包就能比較原版、K05、K10、K15。每個家族只含 Regular 和 Bold。
+- **電腦、閱讀 App 或一般 KOReader**　[下載 TW 原版](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip)，內含原生 Medium 和西文斜體。
+
+![先依排版選普通版或 Vertical，再選 TW 或 TC，最後依裝置和字重選 X3、Original、Emboldened 或 CPFont](docs/choose-zh.png)
+
+[普通版下載表](#standard) · [Vertical 預旋轉版下載表](#vertical) · [比較 TW 與 TC 字形](#forms)
+
+**X3 找不到剛裝的字型？** 完整四樣式 TTF 可能超過韌體的記憶體映射限制，整個家族都不會列出。請先將同名舊資料夾移回電腦，再複製精簡版的家族資料夾並重新啟動。只覆蓋檔案可能會留下舊斜體。需要四種樣式且韌體支援 CPFont v4 時，可在普通版下載表選一個 CPFont 字重，例如 K10。請勿混裝同名 TTF 和 CPFont。
+
+<a id="forms"></a>
+## 比較字形
 
 **TW（月版）** 採用臺灣常見的現代寫法。**TC（丹版）** 保留傳統鉛字印刷的字形。兩版都是繁體中文，收錄相同字元。看看「青」的下半部和「者」的一點，選你讀得習慣的那一排。
 
 ![TW 與 TC 的青、清、者、直、真、令、為、龍](docs/forms.png)
 
-## 再選字重
+## 比較字重
 
 ![TW 版的原始字重、三種加粗程度與原生 Medium](docs/weights.png)
 
@@ -20,6 +34,7 @@
 - **K05、K10、K15** 各自從 Regular 與 Italic 加粗，約對應 KOReader 的 +½、+1、+1½。每組保留原生 Bold 和 Bold Italic。加粗會稍微增加前進寬度，可能改變換行。
 - **Medium** 是上游另行設計的字重。和 K10 的目標字重同為 500，但筆畫、字腔和間距會有差異。想找介於 Regular 和 Bold 之間的字重，可以先比較這兩款。
 
+<a id="standard"></a>
 ## 下載 v1.1.0
 
 一般橫排和閱讀器原生直排請用下表的普通版。電腦或閱讀 App 可先選 **TTF 原版**，使用 Witch(hunt) Reader 的 X3 可先選 **X3 精簡版**。使用 KOReader Vertical Read 補丁請跳到 [Vertical 預旋轉版](#vertical)。
