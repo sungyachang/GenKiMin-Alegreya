@@ -6,7 +6,7 @@ Traditional Chinese reading fonts pairing GenKiMin2 with Alegreya for Latin text
 
 ![Reading sample from After the Rain in Chinese and English](docs/reading.png)
 
-> **Version note** · Downloads below are for v1.1.0, which keeps the original bold styles. The next build (v1.2.0, unreleased) also emboldens Bold and Bold Italic.
+> **New in v1.2.0** · K05, K10 and K15 now embolden Bold and Bold Italic alongside the body text. Replace the whole K family when upgrading. You can keep existing Original and Medium installations.
 
 ## Which ZIP do I need?
 
@@ -16,15 +16,15 @@ These links cover horizontal and native vertical layout. Choose **TW** for conte
 
 | Firmware or app | Device or requirement | TW | TC |
 |---|---|---|---|
-| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-X3.zip) |
-| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
-| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
-| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
-| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
-| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
+| Witch(hunt) Reader 2.58 | X3, X4, X4 Classic, X4 Pro | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-X3.zip) | [X3 compact](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-X3.zip) |
+| Witch(hunt) Reader 2.58 | TTF fails or you need all four styles | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X3, X4 or external RAM disabled | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CrossPoint 2.1.0 | X4 Classic or X4 Pro with PSRAM enabled | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Original.zip) |
+| CrossMux (v4 enabled) | X3, X4 | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [K10 CPFont](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| Xteink stock | TTF reading fonts supported, e.g. Licorice | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Original.zip) |
 | Xteink stock | BIN or XTF only | [Convert](docs/READERS.en.md#stock) | [Convert](docs/READERS.en.md#stock) |
-| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
-| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Emboldened.zip) |
+| KOReader, Readest, other TTF apps | Native weights including Medium | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Original.zip) | [Original TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Original.zip) |
+| TTF readers and apps | K05, K10 and K15 with Latin italics | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Emboldened.zip) | [Heavier TTF](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Emboldened.zip) |
 
 **X3 in the filename means compact TTF.** It includes the original and all three heavier families, each with Regular and Bold. The CPFont links suggest K10 as a starting point. See [all weights](#standard) for Original, Medium and other options. Choose [Vertical](#vertical) only for clockwise page rotation such as the KOReader Vertical Read patch.
 
@@ -52,7 +52,7 @@ These links cover horizontal and native vertical layout. Choose **TW** for conte
 - **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each level starts from the original outlines. Wider advances may change line breaks.
 - **Medium** is a separate design. Both Medium and K10 target 500. Compare counters and spacing to decide which reads better at your usual size.
 
-**Style weights in the upcoming v1.2.0 build**
+**Style weights in v1.2.0**
 
 ![TW styles across Original, K05, K10 and K15](docs/styles.png)
 
@@ -61,25 +61,25 @@ These links cover horizontal and native vertical layout. Choose **TW** for conte
 | Regular / Italic | 400 | 450 | 500 | 550 |
 | Bold / Bold Italic | 700 | 750 | 800 | 850 |
 
-Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged. Replace the whole family when upgrading to avoid mixing versions.
+Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged.
 
 <a id="standard"></a>
-## Downloads for v1.1.0
+## Downloads for v1.2.0
 
 All standard packages are listed below.
 
-All 16 standard ZIPs are unchanged from v1.0.0. Existing users can keep their installations. Sizes are compressed. [SHA256SUMS](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/SHA256SUMS)
+Sizes are compressed. [SHA256SUMS](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/SHA256SUMS)
 
 | Package | TW | TC |
 |---|---|---|
-| TTF · Original | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original.zip) | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original.zip) |
-| TTF · Emboldened | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Emboldened.zip) | [ZIP · 109.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Emboldened.zip) |
-| TTF · X3 | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-X3.zip) | [ZIP · 73.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-X3.zip) |
-| CPFont · Original | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Original-CPFont.zip) |
-| CPFont · Medium | [ZIP · 139.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-Medium-CPFont.zip) | [ZIP · 139.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-Medium-CPFont.zip) |
-| CPFont · K05 | [ZIP · 140.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K05-CPFont.zip) | [ZIP · 140.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K05-CPFont.zip) |
-| CPFont · K10 | [ZIP · 142.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [ZIP · 142.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
-| CPFont · K15 | [ZIP · 143.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TW-K15-CPFont.zip) | [ZIP · 143.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TC-K15-CPFont.zip) |
+| TTF · Original | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Original.zip) | [ZIP · 54.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Original.zip) |
+| TTF · Emboldened | [ZIP · 110.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Emboldened.zip) | [ZIP · 110.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Emboldened.zip) |
+| TTF · X3 | [ZIP · 73.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-X3.zip) | [ZIP · 73.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-X3.zip) |
+| CPFont · Original | [ZIP · 137.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Original-CPFont.zip) | [ZIP · 137.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 139.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-Medium-CPFont.zip) | [ZIP · 139.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 142.1 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K05-CPFont.zip) | [ZIP · 141.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 145.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K10-CPFont.zip) | [ZIP · 145.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 144.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TW-K15-CPFont.zip) | [ZIP · 144.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TC-K15-CPFont.zip) |
 
 <a id="vertical"></a>
 ## Vertical editions for rotated pages
@@ -92,14 +92,14 @@ This preview uses actual TTF glyphs in a software simulation. **For KOReader cho
 
 | Package | TW | TC |
 |---|---|---|
-| TTF · Original | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Original.zip) | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Original.zip) |
-| TTF · Emboldened | [ZIP · 109.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Emboldened.zip) | [ZIP · 109.4 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Emboldened.zip) |
-| TTF · X3 | [ZIP · 72.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-X3.zip) | [ZIP · 72.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-X3.zip) |
-| CPFont · Original | [ZIP · 136.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Original-CPFont.zip) | [ZIP · 136.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Original-CPFont.zip) |
-| CPFont · Medium | [ZIP · 138.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-Medium-CPFont.zip) | [ZIP · 138.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-Medium-CPFont.zip) |
-| CPFont · K05 | [ZIP · 139.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K05-CPFont.zip) | [ZIP · 138.9 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K05-CPFont.zip) |
-| CPFont · K10 | [ZIP · 140.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K10-CPFont.zip) | [ZIP · 140.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K10-CPFont.zip) |
-| CPFont · K15 | [ZIP · 141.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TWVertical-K15-CPFont.zip) | [ZIP · 141.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.1.0/GenKiMinAlegreya-TCVertical-K15-CPFont.zip) |
+| TTF · Original | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-Original.zip) | [ZIP · 54.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-Original.zip) |
+| TTF · Emboldened | [ZIP · 110.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-Emboldened.zip) | [ZIP · 110.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-Emboldened.zip) |
+| TTF · X3 | [ZIP · 73.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-X3.zip) | [ZIP · 73.3 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-X3.zip) |
+| CPFont · Original | [ZIP · 136.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-Original-CPFont.zip) | [ZIP · 136.6 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-Original-CPFont.zip) |
+| CPFont · Medium | [ZIP · 138.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-Medium-CPFont.zip) | [ZIP · 138.2 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-Medium-CPFont.zip) |
+| CPFont · K05 | [ZIP · 141.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-K05-CPFont.zip) | [ZIP · 140.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-K05-CPFont.zip) |
+| CPFont · K10 | [ZIP · 144.0 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-K10-CPFont.zip) | [ZIP · 143.7 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-K10-CPFont.zip) |
+| CPFont · K15 | [ZIP · 144.8 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TWVertical-K15-CPFont.zip) | [ZIP · 144.5 MB](https://github.com/sungyachang/GenKiMin-Alegreya/releases/download/v1.2.0/GenKiMinAlegreya-TCVertical-K15-CPFont.zip) |
 
 ## Installation
 

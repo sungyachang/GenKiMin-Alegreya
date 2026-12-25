@@ -8,7 +8,7 @@ The repository stores the merge, conversion and packaging tools. Font binaries a
 
 - [GenKiMin2 2.000](https://github.com/ButTaiwan/genyo-font/releases) · put GenKiMin2-R.ttc, GenKiMin2-M.ttc, GenKiMin2-B.ttc and SIL_Open_Font_License_1.1.txt together in one directory.
 - [Alegreya 2.003](https://github.com/huertatipografica/Alegreya) · the six static Alegreya-STYLE.ttf files listed in [SOURCES.sha256](SOURCES.sha256). The checksums identify the specific inputs even if a newer release is available.
-- [font-embolden](https://github.com/sungyachang/font-embolden) at local revision `a742a51bf1c09dc5b3d5b8735cdf8e6545c34dcd`. Use a checkout with all-style emboldening enabled by default. The older `bec4d96` revision preserves bold outlines.
+- [font-embolden](https://github.com/sungyachang/font-embolden) at [`a742a51`](https://github.com/sungyachang/font-embolden/commit/a742a51bf1c09dc5b3d5b8735cdf8e6545c34dcd). Use a checkout with all-style emboldening enabled by default. The older `bec4d96` revision preserves bold outlines.
 - [Witch(hunt) Reader](https://github.com/jpirnay/witchhunt-reader/tree/0bdc113eb81f204570b70dd8109af0cc7a9edaa7/lib/EpdFont/scripts) at 0bdc113eb. The scripts directory must contain fontconvert_sdcard.py, kern_extract.py and kern_reduce.py.
 
 Check the licenses of replacement inputs. The included OFL.txt carries the upstream notices for these versions. Update the credits and license if using different sources.
