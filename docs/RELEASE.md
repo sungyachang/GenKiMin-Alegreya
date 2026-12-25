@@ -1,8 +1,8 @@
-# GenKiMin Alegreya v1.1.0
+# GenKiMin Alegreya v1.2.0
 
-本版新增 TW Vertical 與 TC Vertical。普通版的 16 個 ZIP 與 v1.0.0 完全相同，已下載者無須重新安裝。
+K05、K10、K15 的粗體與粗斜體會跟著正文一起加粗。每種樣式均以對應的原始字型為起點。TW、TC 和兩款 Vertical 的 Emboldened、X3 與三種 K 系列 CPFont 共更新 20 包。另 12 包 Original 與 Medium 和 v1.1.0 相同。請整組替換同名家族。
 
-This release adds TW Vertical and TC Vertical. All 16 standard packages are unchanged from v1.0.0.
+K05, K10 and K15 now increase the weight of Bold and Bold Italic alongside Regular and Italic. Each style starts from its own original outlines. Replace the entire family when upgrading. The 20 updated archives cover Emboldened, compact X3 and K-series CPFont for all four editions. The 12 Original and Medium packages are unchanged from v1.1.0.
 
 源起明體 GenKiMin2 2.000 × Alegreya 2.003。TW 為月版，TC 為丹版。
 

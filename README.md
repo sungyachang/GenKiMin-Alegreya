@@ -6,6 +6,8 @@
 
 ![TW 版中英混排。雨後的書店，After the Rain](docs/reading.png)
 
+> **版本提醒**　下方下載連結仍為 v1.1.0，粗體與粗斜體沿用原版。下一版 v1.2.0 尚未發布，會一併加粗 Bold 和 Bold Italic。
+
 ## 該下載哪個 ZIP？
 
 **先確認你用哪套韌體或閱讀 App。** 同一台 X4，用 Witch(hunt) Reader 可選 X3 精簡版，用 CrossPoint 則要用 CPFont。X4 Classic 和 X4 是不同機型。請在「關於」或「系統資訊」查看名稱和版本。
@@ -47,8 +49,19 @@
 ![TW 版的原始字重、三種加粗程度與原生 Medium](docs/weights.png)
 
 - **Original** 包含 Regular、Medium、Bold 和各自的斜體，共六款 TTF。斜體使用 Alegreya 的西文斜體，中文保持正立。
-- **K05、K10、K15** 各自從 Regular 與 Italic 加粗，約對應 KOReader 的 +½、+1、+1½。每組保留原生 Bold 和 Bold Italic。加粗會稍微增加前進寬度，可能改變換行。
+- **K05、K10、K15** 約對應 KOReader 的 +½、+1、+1½。各級距都從原始輪廓加粗，字元前進寬度會略增，可能改變換行。
 - **Medium** 是上游另行設計的字重。和 K10 的目標字重同為 500，但筆畫、字腔和間距會有差異。想找介於 Regular 和 Bold 之間的字重，可以先比較這兩款。
+
+**下一版 v1.2.0 的字重對照**
+
+![TW 版四種樣式從原始到 K15 的中英文比較](docs/styles.png)
+
+| 樣式 | 原始字重 | K05 | K10 | K15 |
+|---|---:|---:|---:|---:|
+| Regular / Italic | 400 | 450 | 500 | 550 |
+| Bold / Bold Italic | 700 | 750 | 800 | 850 |
+
+以 K10 為例，正文從 Regular 加粗至 500，粗體從原始 Bold 加粗至 800，兩款斜體也各自從對應的原始斜體加粗。表中數值為 TTF 標示的字重。完整 TTF 與 CPFont 都含四種樣式，X3 精簡 TTF 只含 Regular 和 Bold。TW、TC 與兩款 Vertical 都適用。Original 和 Medium 維持原樣。升級時請整組替換，避免混用新舊檔案。
 
 <a id="standard"></a>
 ## 下載 v1.1.0
@@ -119,7 +132,7 @@
 
 這組 TW 版 TTF 圖片取自《雨後的書店》。X3 截圖只有黑白，圖中依原字型與截圖位置重建 Two-pass、Normal 的四階灰階，亮度是估計值。[原始截圖與方法](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如粗體「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
+**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入 16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
 
 ## 來源與授權
 

@@ -6,6 +6,8 @@ Traditional Chinese reading fonts pairing GenKiMin2 with Alegreya for Latin text
 
 ![Reading sample from After the Rain in Chinese and English](docs/reading.png)
 
+> **Version note** · Downloads below are for v1.1.0, which keeps the original bold styles. The next build (v1.2.0, unreleased) also emboldens Bold and Bold Italic.
+
 ## Which ZIP do I need?
 
 **Check the firmware or reading app first.** An X4 running Witch(hunt) Reader can use the compact X3 ZIP. The same X4 running CrossPoint needs CPFont. X4 Classic is a separate model. Check About or System Information for the name and version.
@@ -47,8 +49,19 @@ These links cover horizontal and native vertical layout. Choose **TW** for conte
 ![Original, three synthetic weights and native Medium](docs/weights.png)
 
 - **Original** has Regular, Medium, Bold and their italics. Latin letters use genuine Alegreya italics while Chinese remains upright.
-- **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each starts from the original Regular and Italic outlines and retains native Bold and Bold Italic. Expanded advances may change line breaks.
+- **K05, K10 and K15** approximate KOReader +½, +1 and +1½. Each level starts from the original outlines. Wider advances may change line breaks.
 - **Medium** is a separate design. Both Medium and K10 target 500. Compare counters and spacing to decide which reads better at your usual size.
+
+**Style weights in the upcoming v1.2.0 build**
+
+![TW styles across Original, K05, K10 and K15](docs/styles.png)
+
+| Styles | Original | K05 | K10 | K15 |
+|---|---:|---:|---:|---:|
+| Regular / Italic | 400 | 450 | 500 | 550 |
+| Bold / Bold Italic | 700 | 750 | 800 | 850 |
+
+Bold starts from the original Bold face, and Bold Italic from the original Bold Italic. The table shows TTF weight values. Full TTF and CPFont include all four styles. Compact X3 TTF includes Regular and Bold. The same rule applies to TW, TC and both Vertical editions. Original and Medium are unchanged. Replace the whole family when upgrading to avoid mixing versions.
 
 <a id="standard"></a>
 ## Downloads for v1.1.0
@@ -121,7 +134,7 @@ Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) ·
 
 The monochrome X3 screenshots of 《雨後的書店》 provided glyph positions for a four-level reconstruction of two-pass AA at Normal darkness. Gray tones are estimates. [Original screenshots and method](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**Compatibility** · The Witch(hunt) Reader host loader opened all 16 X3 pairs and 180 CPFont files. Its TTF rasterizer can skip complex glyphs such as bold 龘. CPFont contains pre-rendered bitmaps for that character but loses some Latin ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. Actual vertical layout depends on reader support for the TTF vertical tables. The Vertical editions have not been tested on a physical reader.
+**Compatibility** · The Witch(hunt) Reader host loader opened all 16 X3 pairs and 180 CPFont files. Its TTF rasterizer can skip complex glyphs such as 龘 in Original. CPFont contains pre-rendered bitmaps for that character but loses some Latin ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. Actual vertical layout depends on reader support for the TTF vertical tables. The Vertical editions have not been tested on a physical reader.
 
 ## Credits and licensing
 

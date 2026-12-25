@@ -73,6 +73,18 @@ for i, (name, style, suffix) in enumerate(
     if i < 4:
         rule(y + 42)
 im.save(root / "docs" / "weights.png")
+page(582)
+for col, suffix in enumerate(("", "-K05", "-K10", "-K15")):
+    x = 306 + col * 267
+    line(x, 70, suffix.lstrip("-") or "Original", 40, teal)
+    for row, style in enumerate(("Regular", "Italic", "Bold", "BoldItalic")):
+        y = 178 + row * 115
+        if col == 0:
+            line(68, y, "Bold Italic" if row == 3 else style, 40, teal)
+            if row < 3:
+                rule(y + 39)
+        line(x, y, "雨後 Rain", 52, style=style, suffix=suffix)
+im.save(root / "docs" / "styles.png")
 page(800)
 for i, (r, words) in enumerate([("TWVertical", "TW"), ("TCVertical", "TC")]):
     x = 65 + i * 675
