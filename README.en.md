@@ -134,6 +134,8 @@ Native size · [Regular](docs/x3/tc/regular.png) · [K05](docs/x3/tc/k05.png) ·
 
 The monochrome X3 screenshots of 《雨後的書店》 provided glyph positions for a four-level reconstruction of two-pass AA at Normal darkness. Gray tones are estimates. [Original screenshots and method](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
+**Device testing** · The font displayed correctly on an XTEINK X3 running Witch(hunt) Reader.
+
 **Compatibility** · The Witch(hunt) Reader host loader opened all 16 X3 pairs and 180 CPFont files. Its TTF rasterizer can skip complex glyphs such as 龘 in Original. CPFont contains pre-rendered bitmaps for that character but loses some Latin ligatures and OpenType features. CrossPoint guidance is based on firmware source and v4 format checks without device testing. Actual vertical layout depends on reader support for the TTF vertical tables. The Vertical editions have not been tested on a physical reader.
 
 ## Credits and licensing
