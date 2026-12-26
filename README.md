@@ -132,7 +132,9 @@
 
 這組 TW 版 TTF 圖片取自《雨後的書店》。X3 截圖只有黑白，圖中依原字型與截圖位置重建 Two-pass、Normal 的四階灰階，亮度是估計值。[原始截圖與方法](https://github.com/sungyachang/font-embolden/blob/bec4d96/VALIDATION.md#physical-device-testing)
 
-**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入 16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證，尚未在實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
+**實機測試**　已在搭載 Witch(hunt) Reader 的 XTEINK X3 上確認字型可正常顯示。
+
+**相容性與限制**　Witch(hunt) Reader 的主機版測試可載入 16 組 X3 字型與全部 180 個 CPFont。X3 的 TTF 光柵化器可能略過少數複雜字，例如 Original 的「龘」。CPFont 已包含這個字的點陣，但無法保留所有西文連字與 OpenType 功能。CrossPoint Reader 的建議依據為韌體原始碼與 v4 格式檢查，尚未實機驗證。一般 TTF 保留直排相關表格，實際直排依閱讀軟體而定。Vertical 版尚未在實機驗證。
 
 ## 來源與授權
 
